@@ -1,0 +1,5 @@
+0 Background Noise
+1 Ketuk Pintu
+2 Piring Pecah
+3 Tepuk Tangan
+4 bayi nangis
